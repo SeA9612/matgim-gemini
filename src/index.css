@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ivory: #FAF8F3;
+  --color-ivory-deep: #F2EDE2;
+  --color-sage-50: #F1F7F3;
+  --color-sage-100: #DFECE4;
+  --color-sage-200: #C0DACA;
+  --color-sage-600: #2F6B4F;
+  --color-sage-700: #255740;
+  --color-sage-800: #1C4331;
+  --color-ink: #1F2923;
+  --color-ink-muted: #5C6B62;
+  --color-warm-amber: #C97A2B;
+  --color-alert-red: #C93B3B;
+}
+
+@layer base {
+  body {
+    font-family: "Pretendard Variable", "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+    background-color: #FAF8F3;
+    color: #1F2923;
+  }
+}
+
+/* 부드러운 스크롤바 */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-thumb {
+  background: #CBD7CF;
+  border-radius: 9999px;
+}

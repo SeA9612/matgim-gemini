@@ -1,0 +1,885 @@
+[
+  {
+    "id": "cg-1",
+    "name": "김서연",
+    "age": 34,
+    "district": "유성구",
+    "neighborhood": "봉명동 · 도안신도시",
+    "avatarBg": "#E3EFE7",
+    "avatarAccent": "#2F6B4F",
+    "avatarEmoji": "🌿",
+    "experienceYears": 8,
+    "rating": 4.9,
+    "reviewCount": 4,
+    "hourlyRate": 16000,
+    "tagline": "국공립 어린이집 6년 경력, 차분한 놀이·하원 돌봄 전문",
+    "bio": "안녕하세요, 아이의 속도에 맞춰 기다려 주는 돌봄 선생님 김서연입니다. 유성구 국공립 어린이집에서 6년간 만 1~5세 담임을 맡았고, 현재는 1:1 가정 방문 돌봄을 전담하고 있습니다. 알레르기 식단 관리와 그림책 상호작용 놀이에 강점이 있습니다.",
+    "specialties": ["하원 픽업", "그림책 놀이", "알레르기 식사 케어", "영유아 응급처치"],
+    "availableDays": ["월", "화", "수", "목", "금"],
+    "availableTime": "09:00 ~ 20:00",
+    "ageGroups": ["영아 (0~2세)", "유아 (3~5세)", "초등 저학년 (6~9세)"],
+    "aiMatchReason": "유성구 활동 · 영유아 8년 경력 · 4종 인증 완료",
+    "badges": [
+      {
+        "type": "identity",
+        "verified": true,
+        "label": "신원 인증 완료",
+        "shortLabel": "신원 인증",
+        "verifiedAt": "2026.11.02",
+        "verifiedBy": "맡김 신뢰검증팀 (PASS·주민등록증 대조)",
+        "method": "정부24 신분증 진위 확인 + 본인 명의 계좌·휴대폰 2단계 대면 확인",
+        "summary": "실명, 거주지(대전 유성구), 본인 연락처가 공식 서류와 100% 일치함을 검증했습니다."
+      },
+      {
+        "type": "certificate",
+        "verified": true,
+        "label": "보육교사 1급 자격증",
+        "shortLabel": "보육교사 1급",
+        "verifiedAt": "2026.11.03",
+        "verifiedBy": "한국보육진흥원 자격 조회 연동",
+        "method": "보건복지부 발급 보육교사 1급 자격증 원본 스캔 및 발급번호 실시간 대조",
+        "summary": "보육교사 1급(제2018-04921호) 및 대한적십자사 영유아 심폐소생술 수료증이 확인되었습니다."
+      },
+      {
+        "type": "criminal",
+        "verified": true,
+        "label": "범죄경력 조회 완료",
+        "shortLabel": "범죄경력 조회",
+        "verifiedAt": "2026.11.05",
+        "verifiedBy": "관할 경찰서 범죄경력회보서 발급시스템",
+        "method": "성범죄·아동학대 관련 범죄 전력 조회 회보서 원본 제출 및 6개월 주기 재검증",
+        "summary": "아동복지법 및 아동·청소년의 성보호에 관한 법률상 결격 사유 '해당 없음'이 확인되었습니다."
+      },
+      {
+        "type": "insurance",
+        "verified": true,
+        "label": "배상책임보험 가입",
+        "shortLabel": "배상책임보험",
+        "verifiedAt": "2026.11.06",
+        "verifiedBy": "KB손해보험 × 맡김 플랫폼 단체 가입",
+        "method": "돌봄 중 대인·대물 사고 배상책임보험(최대 1억 원 한도) 자동 가입 및 증권 확인",
+        "summary": "돌봄 시간 중 발생할 수 있는 아이 안전사고 및 가정 내 파손에 대해 최대 1억 원까지 보장됩니다."
+      }
+    ],
+    "careers": [
+      { "period": "2024.03 ~ 현재", "organization": "맡김 1:1 전담 돌봄 선생님", "role": "대전 유성구·서구 영유아 가정 방문 돌봄 (누적 420회)" },
+      { "period": "2018.03 ~ 2024.02", "organization": "대전 도안 국공립 어린이집", "role": "만 2세~4세 담임 교사 및 주임 교사" }
+    ],
+    "reviews": [
+      {
+        "id": "r1-1",
+        "parentName": "박지민 어머니",
+        "childAge": "4세 여아",
+        "date": "2026.12.08",
+        "rating": 5.0,
+        "punctuality": 5,
+        "communication": 5,
+        "childReaction": 5,
+        "content": "아이가 낯을 많이 가리는데 첫날부터 그림책으로 마음을 열어 주셨어요. 시간마다 사진과 메모를 보내주셔서 회사에서도 안심이 됐습니다."
+      },
+      {
+        "id": "r1-2",
+        "parentName": "이현우 아버지",
+        "childAge": "3세 남아",
+        "date": "2026.11.29",
+        "rating": 5.0,
+        "punctuality": 5,
+        "communication": 5,
+        "childReaction": 5,
+        "content": "달걀 알레르기가 있어 걱정이 많았는데 간식 성분표까지 사진으로 확인시켜 주셔서 정말 감사했습니다. 다음 주에도 예약했습니다."
+      },
+      {
+        "id": "r1-3",
+        "parentName": "최수진 어머니",
+        "childAge": "5세 여아",
+        "date": "2026.11.18",
+        "rating": 4.8,
+        "punctuality": 5,
+        "communication": 5,
+        "childReaction": 5,
+        "content": "하원 후 놀이터에서 안전하게 놀아주고 손 씻기부터 저녁 식사까지 깔끔하게 마무리해 주셨어요."
+      },
+      {
+        "id": "r1-4",
+        "parentName": "정다은 어머니",
+        "childAge": "2세 남아",
+        "date": "2026.11.04",
+        "rating": 4.8,
+        "punctuality": 5,
+        "communication": 4,
+        "childReaction": 5,
+        "content": "약속 시간 10분 전에 미리 도착하셔서 인수인계가 여유로웠습니다. 아이가 선생님을 정말 좋아해요."
+      }
+    ]
+  },
+  {
+    "id": "cg-2",
+    "name": "이정훈",
+    "age": 31,
+    "district": "서구",
+    "neighborhood": "둔산동 · 탄방동",
+    "avatarBg": "#E6EEF5",
+    "avatarAccent": "#2C5978",
+    "avatarEmoji": "🧩",
+    "experienceYears": 5,
+    "rating": 4.8,
+    "reviewCount": 4,
+    "hourlyRate": 15000,
+    "tagline": "초등 체육·블록 놀이·등하원 안전 동행 전문",
+    "bio": "활동적인 아이들과 안전하게 에너지를 발산하는 돌봄 선생님 이정훈입니다. 유아체육 지도사 자격과 초등 방과후 돌봄 강사 경력을 바탕으로, 스마트폰 대신 몸놀이·보드게임·숙제 지도로 알찬 시간을 만들어 드립니다.",
+    "specialties": ["신체·야외 놀이", "초등 숙제 지도", "등하원 동행", "보드게임"],
+    "availableDays": ["월", "화", "수", "목", "금", "토"],
+    "availableTime": "13:00 ~ 21:00",
+    "ageGroups": ["유아 (3~5세)", "초등 저학년 (6~9세)", "초등 고학년 (10~12세)"],
+    "aiMatchReason": "서구 활동 · 활동형 놀이·초등 돌봄 특화 · 4종 인증 완료",
+    "badges": [
+      {
+        "type": "identity",
+        "verified": true,
+        "label": "신원 인증 완료",
+        "shortLabel": "신원 인증",
+        "verifiedAt": "2026.10.15",
+        "verifiedBy": "맡김 신뢰검증팀 (PASS·주민등록증 대조)",
+        "method": "정부24 신분증 진위 확인 및 대전 서구 실거주지 확인",
+        "summary": "실명 및 본인 연락처, 거주지 검증이 완료되었습니다."
+      },
+      {
+        "type": "certificate",
+        "verified": true,
+        "label": "유아체육·방과후지도사",
+        "shortLabel": "방과후지도사",
+        "verifiedAt": "2026.10.16",
+        "verifiedBy": "민간자격정보서비스 및 경력증명서 대조",
+        "method": "방과후돌봄지도사 1급 및 초등학교 돌봄교실 재직 경력증명서 원본 확인",
+        "summary": "초등 돌봄 및 유아체육 지도 자격과 5년 현장 경력이 검증되었습니다."
+      },
+      {
+        "type": "criminal",
+        "verified": true,
+        "label": "범죄경력 조회 완료",
+        "shortLabel": "범죄경력 조회",
+        "verifiedAt": "2026.10.18",
+        "verifiedBy": "관할 경찰서 범죄경력회보서 발급시스템",
+        "method": "성범죄·아동학대 관련 범죄 전력 조회 회보서 원본 검증",
+        "summary": "관련 법률상 결격 사유 '해당 없음'이 확인되었습니다."
+      },
+      {
+        "type": "insurance",
+        "verified": true,
+        "label": "배상책임보험 가입",
+        "shortLabel": "배상책임보험",
+        "verifiedAt": "2026.10.19",
+        "verifiedBy": "KB손해보험 × 맡김 플랫폼 단체 가입",
+        "method": "대인·대물 배상책임보험 최대 1억 원 한도 가입 완료",
+        "summary": "야외 놀이 및 가정 내 돌봄 중 사고 발생 시 최대 1억 원까지 보장됩니다."
+      }
+    ],
+    "careers": [
+      { "period": "2023.09 ~ 현재", "organization": "맡김 1:1 돌봄 선생님", "role": "대전 서구 초등·유아 방과후 돌봄 및 놀이 케어" },
+      { "period": "2021.03 ~ 2023.08", "organization": "대전 둔산 초등 방과후 돌봄교실", "role": "전담 강사 및 하교 안전 지도" }
+    ],
+    "reviews": [
+      {
+        "id": "r2-1",
+        "parentName": "김도현 어머니",
+        "childAge": "7세 남아",
+        "date": "2026.12.05",
+        "rating": 5.0,
+        "punctuality": 5,
+        "communication": 5,
+        "childReaction": 5,
+        "content": "에너지 넘치는 아들인데 3시간 동안 영상 한 번 안 보고 레고랑 보드게임으로 신나게 놀았대요. 숙제까지 끝내놓으셔서 감동!"
+      },
+      {
+        "id": "r2-2",
+        "parentName": "윤서아 아버지",
+        "childAge": "6세 여아",
+        "date": "2026.11.24",
+        "rating": 4.8,
+        "punctuality": 5,
+        "communication": 5,
+        "childReaction": 5,
+        "content": "등하원 동선마다 도착 알림을 보내주셔서 믿음이 갔습니다. 차분하고 예의 바르세요."
+      },
+      {
+        "id": "r2-3",
+        "parentName": "강민재 어머니",
+        "childAge": "8세 남아",
+        "date": "2026.11.10",
+        "rating": 4.7,
+        "punctuality": 5,
+        "communication": 4,
+        "childReaction": 5,
+        "content": "아이가 다음엔 언제 오시냐고 매일 물어봅니다. 퇴근 체크 후 정리 정돈까지 깔끔했어요."
+      },
+      {
+        "id": "r2-4",
+        "parentName": "오지혜 어머니",
+        "childAge": "5세 남아",
+        "date": "2026.10.28",
+        "rating": 4.7,
+        "punctuality": 4,
+        "communication": 5,
+        "childReaction": 5,
+        "content": "아이 눈높이에 맞춰 설명해 주시는 모습이 인상 깊었습니다."
+      }
+    ]
+  },
+  {
+    "id": "cg-3",
+    "name": "박미경",
+    "age": 46,
+    "district": "서구",
+    "neighborhood": "관저동 · 가수원동",
+    "avatarBg": "#F5ECE2",
+    "avatarAccent": "#9A5B25",
+    "avatarEmoji": "🌼",
+    "experienceYears": 11,
+    "rating": 5.0,
+    "reviewCount": 5,
+    "hourlyRate": 18000,
+    "tagline": "신생아·영아 돌봄 11년 베테랑, 이유식·수면 루틴 케어",
+    "bio": "두 아이를 키운 엄마이자 11년 경력의 영유아 전문 돌봄 선생님 박미경입니다. 산후도우미 및 영아전담 어린이집 경력이 있어 신생아부터 만 3세 영아까지 부모님이 가장 마음 편히 맡기실 수 있도록 정성껏 돌봅니다.",
+    "specialties": ["신생아·영아 케어", "이유식 조리", "낮잠 루틴", "감기·컨디션 관찰"],
+    "availableDays": ["월", "화", "수", "목", "금"],
+    "availableTime": "08:30 ~ 18:30",
+    "ageGroups": ["영아 (0~2세)", "유아 (3~5세)"],
+    "aiMatchReason": "서구 최고 평점 5.0 · 영아 11년 베테랑 · 4종 인증 완료",
+    "badges": [
+      {
+        "type": "identity",
+        "verified": true,
+        "label": "신원 인증 완료",
+        "shortLabel": "신원 인증",
+        "verifiedAt": "2026.09.20",
+        "verifiedBy": "맡김 신뢰검증팀 (대면 인터뷰 포함)",
+        "method": "정부24 신분증 진위 확인 + 플랫폼 센터 직접 방문 대면 인터뷰 완료",
+        "summary": "신원 및 거주지, 비상연락망까지 직접 대면 검증이 완료되었습니다."
+      },
+      {
+        "type": "certificate",
+        "verified": true,
+        "label": "보육교사 1급 · 산후관리사",
+        "shortLabel": "보육교사 1급",
+        "verifiedAt": "2026.09.21",
+        "verifiedBy": "한국보육진흥원 및 보건소 건강진단서 대조",
+        "method": "보육교사 1급 자격증 + 최근 6개월 내 보건소 건강진단결과서 확인",
+        "summary": "영아 돌봄 필수 자격 및 감염병 예방 건강검진 정상 소견이 확인되었습니다."
+      },
+      {
+        "type": "criminal",
+        "verified": true,
+        "label": "범죄경력 조회 완료",
+        "shortLabel": "범죄경력 조회",
+        "verifiedAt": "2026.09.22",
+        "verifiedBy": "관할 경찰서 범죄경력회보서 발급시스템",
+        "method": "성범죄·아동학대 관련 범죄 전력 조회 회보서 원본 대조",
+        "summary": "결격 사유 '해당 없음'이 공식 확인되었습니다."
+      },
+      {
+        "type": "insurance",
+        "verified": true,
+        "label": "배상책임보험 가입",
+        "shortLabel": "배상책임보험",
+        "verifiedAt": "2026.09.22",
+        "verifiedBy": "KB손해보험 × 맡김 플랫폼 단체 가입",
+        "method": "영유아 특약 포함 배상책임보험(최대 1억 원) 가입 완료",
+        "summary": "돌봄 중 모든 안전사고에 대해 최대 1억 원 한도로 보상 지원됩니다."
+      }
+    ],
+    "careers": [
+      { "period": "2021.01 ~ 현재", "organization": "맡김 영아 전담 마스터 선생님", "role": "대전 서구 신생아·영아 가정 돌봄" },
+      { "period": "2015.03 ~ 2020.12", "organization": "대전 관저 영아전담 어린이집", "role": "만 0~1세반 담임 교사" }
+    ],
+    "reviews": [
+      {
+        "id": "r3-1",
+        "parentName": "한소희 어머니",
+        "childAge": "1세 여아",
+        "date": "2026.12.11",
+        "rating": 5.0,
+        "punctuality": 5,
+        "communication": 5,
+        "childReaction": 5,
+        "content": "아기가 낯가림이 심해서 병원 갈 때 맡기기가 무서웠는데, 10분 만에 선생님 품에서 낮잠을 잤어요. 진짜 베테랑이십니다."
+      },
+      {
+        "id": "r3-2",
+        "parentName": "송민수 아버지",
+        "childAge": "2세 남아",
+        "date": "2026.12.01",
+        "rating": 5.0,
+        "punctuality": 5,
+        "communication": 5,
+        "childReaction": 5,
+        "content": "수유량, 기저귀 횟수, 낮잠 시간을 분 단위로 기록해서 공유해 주셨습니다. 믿고 맡길 수 있어요."
+      },
+      {
+        "id": "r3-3",
+        "parentName": "임유진 어머니",
+        "childAge": "1세 남아",
+        "date": "2026.11.19",
+        "rating": 5.0,
+        "punctuality": 5,
+        "communication": 5,
+        "childReaction": 5,
+        "content": "이유식 먹일 때 어찌나 차분하신지 평소보다 두 배나 잘 먹었네요. 주방 정리도 완벽했습니다."
+      },
+      {
+        "id": "r3-4",
+        "parentName": "배지영 어머니",
+        "childAge": "3세 여아",
+        "date": "2026.11.05",
+        "rating": 5.0,
+        "punctuality": 5,
+        "communication": 5,
+        "childReaction": 5,
+        "content": "시급이 다른 분보다 조금 높지만 그 이상의 안정감을 주셔서 전혀 아깝지 않았습니다."
+      },
+      {
+        "id": "r3-5",
+        "parentName": "조현정 어머니",
+        "childAge": "2세 여아",
+        "date": "2026.10.22",
+        "rating": 5.0,
+        "punctuality": 5,
+        "communication": 5,
+        "childReaction": 5,
+        "content": "정기 돌봄으로 계속 모시고 싶을 만큼 따뜻하고 꼼꼼한 선생님이십니다."
+      }
+    ]
+  },
+  {
+    "id": "cg-4",
+    "name": "최하은",
+    "age": 27,
+    "district": "중구",
+    "neighborhood": "오류동 · 문화동",
+    "avatarBg": "#F3E8EE",
+    "avatarAccent": "#8A4668",
+    "avatarEmoji": "🎨",
+    "experienceYears": 3,
+    "rating": 4.6,
+    "reviewCount": 3,
+    "hourlyRate": 13000,
+    "tagline": "아동미술 전공, 만들기·그림 놀이 중심 창의 돌봄",
+    "bio": "아동미술을 전공하고 유치원 방과후 미술교사로 일한 최하은입니다. 클레이, 종이접기, 물감 놀이 등 아이가 스스로 작품을 완성하며 성취감을 느끼는 돌봄을 지향합니다.",
+    "specialties": ["미술·만들기 놀이", "동화 구연", "하원 돌봄", "주말 단기 케어"],
+    "availableDays": ["화", "목", "금", "토", "일"],
+    "availableTime": "10:00 ~ 19:00",
+    "ageGroups": ["유아 (3~5세)", "초등 저학년 (6~9세)"],
+    "aiMatchReason": "중구 활동 · 주말 가능 · 합리적 시급 13,000원",
+    "badges": [
+      {
+        "type": "identity",
+        "verified": true,
+        "label": "신원 인증 완료",
+        "shortLabel": "신원 인증",
+        "verifiedAt": "2026.11.12",
+        "verifiedBy": "맡김 신뢰검증팀 (PASS·주민등록증 대조)",
+        "method": "정부24 신분증 진위 확인 및 본인 계좌 검증",
+        "summary": "실명 및 대전 중구 거주지 검증이 완료되었습니다."
+      },
+      {
+        "type": "certificate",
+        "verified": true,
+        "label": "유치원 정교사 2급",
+        "shortLabel": "유치원 정교사",
+        "verifiedAt": "2026.11.13",
+        "verifiedBy": "교육부 교원자격증 진위 확인",
+        "method": "유치원 정교사 2급 및 아동미술지도사 자격 원본 대조",
+        "summary": "정식 교원자격증 및 미술 지도 자격이 검증되었습니다."
+      },
+      {
+        "type": "criminal",
+        "verified": true,
+        "label": "범죄경력 조회 완료",
+        "shortLabel": "범죄경력 조회",
+        "verifiedAt": "2026.11.14",
+        "verifiedBy": "관할 경찰서 범죄경력회보서 발급시스템",
+        "method": "성범죄·아동학대 관련 범죄 전력 조회 회보서 검증",
+        "summary": "결격 사유 '해당 없음'이 확인되었습니다."
+      },
+      {
+        "type": "insurance",
+        "verified": false,
+        "label": "배상책임보험 갱신 중",
+        "shortLabel": "보험 갱신 중",
+        "verifiedBy": "KB손해보험 × 맡김 플랫폼",
+        "method": "연간 갱신 서류 심사 진행 중 (영업일 1~2일 소요 예정)",
+        "summary": "현재 배상책임보험 연간 갱신 절차가 진행 중입니다. 갱신 완료 후 4종 전체 인증이 활성화됩니다.",
+        "pendingReason": "배상책임보험 연간 갱신 심사 중 (3/4 인증 완료)"
+      }
+    ],
+    "careers": [
+      { "period": "2024.05 ~ 현재", "organization": "맡김 돌봄 선생님", "role": "대전 중구 유아·초등 미술 놀이 돌봄" },
+      { "period": "2023.03 ~ 2024.04", "organization": "문화동 해맑은 유치원", "role": "방과후 아동미술 전담 교사" }
+    ],
+    "reviews": [
+      {
+        "id": "r4-1",
+        "parentName": "서지연 어머니",
+        "childAge": "5세 여아",
+        "date": "2026.12.04",
+        "rating": 4.8,
+        "punctuality": 5,
+        "communication": 5,
+        "childReaction": 5,
+        "content": "종이접기랑 클레이로 동물원을 만들어 놨더라고요! 아이가 너무 행복해해서 주말마다 부탁드리고 싶어요."
+      },
+      {
+        "id": "r4-2",
+        "parentName": "문준호 아버지",
+        "childAge": "6세 남아",
+        "date": "2026.11.21",
+        "rating": 4.5,
+        "punctuality": 4,
+        "communication": 5,
+        "childReaction": 5,
+        "content": "미술 놀이 후 뒷정리까지 깔끔하게 해주셨어요. 밝고 친절하십니다."
+      },
+      {
+        "id": "r4-3",
+        "parentName": "신예린 어머니",
+        "childAge": "4세 여아",
+        "date": "2026.11.08",
+        "rating": 4.5,
+        "punctuality": 5,
+        "communication": 4,
+        "childReaction": 5,
+        "content": "시급이 부담 없고 아이와 호흡이 잘 맞았어요."
+      }
+    ]
+  },
+  {
+    "id": "cg-5",
+    "name": "정우성",
+    "age": 38,
+    "district": "유성구",
+    "neighborhood": "노은동 · 지족동",
+    "avatarBg": "#E4EFEF",
+    "avatarAccent": "#246A73",
+    "avatarEmoji": "📚",
+    "experienceYears": 7,
+    "rating": 4.9,
+    "reviewCount": 4,
+    "hourlyRate": 17000,
+    "tagline": "초등 학습·독서 지도 및 형제·자매 동시 돌봄 가능",
+    "bio": "초등학교 학습 멘토 및 지역아동센터 생활복지사로 7년간 근무한 정우성입니다. 차분한 독서 습관 형성, 연산·영어 숙제 체크, 그리고 형제·자매 간 갈등 조율까지 안정적으로 이끌어 드립니다.",
+    "specialties": ["독서·학습 지도", "형제·자매 돌봄", "영어 동화", "저녁 식사 챙김"],
+    "availableDays": ["월", "수", "목", "금", "토"],
+    "availableTime": "14:00 ~ 21:00",
+    "ageGroups": ["유아 (3~5세)", "초등 저학년 (6~9세)", "초등 고학년 (10~12세)"],
+    "aiMatchReason": "유성구 노은·지족 · 초등 학습 7년 경력 · 4종 인증 완료",
+    "badges": [
+      {
+        "type": "identity",
+        "verified": true,
+        "label": "신원 인증 완료",
+        "shortLabel": "신원 인증",
+        "verifiedAt": "2026.10.02",
+        "verifiedBy": "맡김 신뢰검증팀 (PASS·주민등록증 대조)",
+        "method": "정부24 신분증 진위 확인 및 대면 서류 검증 완료",
+        "summary": "실명 및 대전 유성구 거주지 검증이 완료되었습니다."
+      },
+      {
+        "type": "certificate",
+        "verified": true,
+        "label": "사회복지사 1급 · 독서지도사",
+        "shortLabel": "사회복지사 1급",
+        "verifiedAt": "2026.10.03",
+        "verifiedBy": "한국사회복지사협회 자격 조회",
+        "method": "사회복지사 1급 자격번호 조회 및 아동센터 경력증명서 확인",
+        "summary": "아동 복지 전문 자격 및 7년 현장 경력이 검증되었습니다."
+      },
+      {
+        "type": "criminal",
+        "verified": true,
+        "label": "범죄경력 조회 완료",
+        "shortLabel": "범죄경력 조회",
+        "verifiedAt": "2026.10.04",
+        "verifiedBy": "관할 경찰서 범죄경력회보서 발급시스템",
+        "method": "성범죄·아동학대 관련 범죄 전력 조회 회보서 원본 검증",
+        "summary": "결격 사유 '해당 없음'이 확인되었습니다."
+      },
+      {
+        "type": "insurance",
+        "verified": true,
+        "label": "배상책임보험 가입",
+        "shortLabel": "배상책임보험",
+        "verifiedAt": "2026.10.05",
+        "verifiedBy": "KB손해보험 × 맡김 플랫폼 단체 가입",
+        "method": "대인·대물 배상책임보험 최대 1억 원 한도 가입 완료",
+        "summary": "돌봄 중 안전사고 및 파손에 대해 최대 1억 원까지 보장됩니다."
+      }
+    ],
+    "careers": [
+      { "period": "2023.03 ~ 현재", "organization": "맡김 전담 돌봄 선생님", "role": "유성구 초등 방과후·저녁 돌봄" },
+      { "period": "2019.01 ~ 2023.02", "organization": "대전 유성구 지역아동센터", "role": "아동 생활복지사 및 학습 멘토" }
+    ],
+    "reviews": [
+      {
+        "id": "r5-1",
+        "parentName": "김태훈 어머니",
+        "childAge": "8세·6세 남매",
+        "date": "2026.12.09",
+        "rating": 5.0,
+        "punctuality": 5,
+        "communication": 5,
+        "childReaction": 5,
+        "content": "남매가 자주 다투는데 선생님이 오시면 사이좋게 책도 읽고 숙제도 끝내놔요. 정말 든든합니다."
+      },
+      {
+        "id": "r5-2",
+        "parentName": "이은주 어머니",
+        "childAge": "9세 여아",
+        "date": "2026.11.27",
+        "rating": 4.9,
+        "punctuality": 5,
+        "communication": 5,
+        "childReaction": 5,
+        "content": "야근이 길어졌는데 시간 연장 요청에도 흔쾌히 배려해 주셨습니다. 소통이 정말 빨라요."
+      },
+      {
+        "id": "r5-3",
+        "parentName": "박성민 아버지",
+        "childAge": "7세 남아",
+        "date": "2026.11.12",
+        "rating": 4.8,
+        "punctuality": 5,
+        "communication": 5,
+        "childReaction": 4,
+        "content": "차분하고 신뢰감 있는 목소리라 아이가 금방 따르네요."
+      },
+      {
+        "id": "r5-4",
+        "parentName": "최윤아 어머니",
+        "childAge": "6세 여아",
+        "date": "2026.10.30",
+        "rating": 4.9,
+        "punctuality": 5,
+        "communication": 5,
+        "childReaction": 5,
+        "content": "독서 기록장까지 사진 찍어 보내주셔서 부모 입장에서 너무 만족스러웠습니다."
+      }
+    ]
+  },
+  {
+    "id": "cg-6",
+    "name": "한지우",
+    "age": 25,
+    "district": "동구",
+    "neighborhood": "가양동 · 용전동",
+    "avatarBg": "#EEF2E2",
+    "avatarAccent": "#567028",
+    "avatarEmoji": "🌱",
+    "experienceYears": 2,
+    "rating": 4.4,
+    "reviewCount": 3,
+    "hourlyRate": 12000,
+    "tagline": "유아교육과 졸업, 밝은 에너지의 등하원·단기 돌봄",
+    "bio": "유아교육과를 졸업하고 어린이집 실습 및 보조교사로 활동해 온 한지우입니다. 짧은 시간 급하게 돌봄이 필요하실 때도 성실하게 달려가 아이와 즐겁게 놀아드립니다.",
+    "specialties": ["긴급 단기 돌봄", "등하원 동행", "동요·율동 놀이", "간식 챙김"],
+    "availableDays": ["월", "화", "수", "목", "금", "토", "일"],
+    "availableTime": "09:00 ~ 21:00",
+    "ageGroups": ["유아 (3~5세)", "초등 저학년 (6~9세)"],
+    "aiMatchReason": "동구 활동 · 전 요일 가능 · 최저 시급 12,000원",
+    "badges": [
+      {
+        "type": "identity",
+        "verified": true,
+        "label": "신원 인증 완료",
+        "shortLabel": "신원 인증",
+        "verifiedAt": "2026.11.20",
+        "verifiedBy": "맡김 신뢰검증팀 (PASS·주민등록증 대조)",
+        "method": "정부24 신분증 진위 확인 및 본인 계좌 확인",
+        "summary": "실명 및 대전 동구 거주지 검증이 완료되었습니다."
+      },
+      {
+        "type": "certificate",
+        "verified": false,
+        "label": "자격증 원본 심사 중",
+        "shortLabel": "자격 검증 중",
+        "verifiedBy": "한국보육진흥원 자격 조회 연동",
+        "method": "보육교사 2급 자격증 발급번호 대조 심사 진행 중",
+        "summary": "졸업증명서는 확인되었으며, 보육교사 2급 정식 자격증 원본 대조가 진행 중입니다.",
+        "pendingReason": "보육교사 2급 원본 대조 심사 중 (3/4 인증 완료)"
+      },
+      {
+        "type": "criminal",
+        "verified": true,
+        "label": "범죄경력 조회 완료",
+        "shortLabel": "범죄경력 조회",
+        "verifiedAt": "2026.11.21",
+        "verifiedBy": "관할 경찰서 범죄경력회보서 발급시스템",
+        "method": "성범죄·아동학대 관련 범죄 전력 조회 회보서 원본 검증",
+        "summary": "결격 사유 '해당 없음'이 확인되었습니다."
+      },
+      {
+        "type": "insurance",
+        "verified": true,
+        "label": "배상책임보험 가입",
+        "shortLabel": "배상책임보험",
+        "verifiedAt": "2026.11.22",
+        "verifiedBy": "KB손해보험 × 맡김 플랫폼 단체 가입",
+        "method": "대인·대물 배상책임보험 최대 1억 원 한도 가입 완료",
+        "summary": "돌봄 중 안전사고 및 파손에 대해 최대 1억 원까지 보장됩니다."
+      }
+    ],
+    "careers": [
+      { "period": "2025.03 ~ 현재", "organization": "맡김 돌봄 선생님", "role": "대전 동구 단기·주말 아이 돌봄" },
+      { "period": "2024.03 ~ 2025.02", "organization": "대전 동구 푸른 어린이집", "role": "연장반 보조교사" }
+    ],
+    "reviews": [
+      {
+        "id": "r6-1",
+        "parentName": "김나연 어머니",
+        "childAge": "4세 여아",
+        "date": "2026.12.07",
+        "rating": 4.6,
+        "punctuality": 5,
+        "communication": 5,
+        "childReaction": 5,
+        "content": "급하게 병원 일정이 생겨 부탁드렸는데 밝게 웃으며 아이를 잘 봐주셨어요."
+      },
+      {
+        "id": "r6-2",
+        "parentName": "장현석 아버지",
+        "childAge": "5세 남아",
+        "date": "2026.11.25",
+        "rating": 4.3,
+        "punctuality": 4,
+        "communication": 4,
+        "childReaction": 5,
+        "content": "경력은 짧지만 열정적이고 아이와 눈높이가 잘 맞아요. 시급도 합리적입니다."
+      },
+      {
+        "id": "r6-3",
+        "parentName": "유미라 어머니",
+        "childAge": "3세 여아",
+        "date": "2026.11.14",
+        "rating": 4.3,
+        "punctuality": 5,
+        "communication": 4,
+        "childReaction": 4,
+        "content": "시간 약속 정확하시고 사진 보고도 성실히 보내주셨습니다."
+      }
+    ]
+  },
+  {
+    "id": "cg-7",
+    "name": "오수진",
+    "age": 41,
+    "district": "대덕구",
+    "neighborhood": "송촌동 · 법동",
+    "avatarBg": "#E7EFE4",
+    "avatarAccent": "#3A6B41",
+    "avatarEmoji": "🍀",
+    "experienceYears": 9,
+    "rating": 4.7,
+    "reviewCount": 4,
+    "hourlyRate": 15500,
+    "tagline": "간호조무사·보육교사 더블 자격, 아픈 아이·알레르기 케어",
+    "bio": "소아과 간호조무사 4년, 어린이집 교사 5년 경력의 오수진입니다. 열이 나거나 약 복용이 필요한 아이, 아토피·식품 알레르기가 있는 아이도 투약 지침에 맞춰 꼼꼼하고 안전하게 돌봅니다.",
+    "specialties": ["투약·컨디션 케어", "알레르기 관리", "영유아 돌봄", "하원·저녁 식사"],
+    "availableDays": ["월", "화", "수", "목", "금"],
+    "availableTime": "08:00 ~ 19:00",
+    "ageGroups": ["영아 (0~2세)", "유아 (3~5세)", "초등 저학년 (6~9세)"],
+    "aiMatchReason": "대덕구 활동 · 소아과·보육 9년 경력 · 4종 인증 완료",
+    "badges": [
+      {
+        "type": "identity",
+        "verified": true,
+        "label": "신원 인증 완료",
+        "shortLabel": "신원 인증",
+        "verifiedAt": "2026.10.28",
+        "verifiedBy": "맡김 신뢰검증팀 (PASS·주민등록증 대조)",
+        "method": "정부24 신분증 진위 확인 및 대전 대덕구 실거주지 확인",
+        "summary": "신원 및 연락처, 거주지 검증이 완료되었습니다."
+      },
+      {
+        "type": "certificate",
+        "verified": true,
+        "label": "보육교사 2급 · 간호조무사",
+        "shortLabel": "보육·간호 자격",
+        "verifiedAt": "2026.10.29",
+        "verifiedBy": "보건복지부 자격조회 시스템 연동",
+        "method": "간호조무사 자격증 및 보육교사 2급 자격증 2종 원본 확인",
+        "summary": "의료 보조 및 보육 관련 국가 공인 자격 2종이 모두 검증되었습니다."
+      },
+      {
+        "type": "criminal",
+        "verified": true,
+        "label": "범죄경력 조회 완료",
+        "shortLabel": "범죄경력 조회",
+        "verifiedAt": "2026.10.30",
+        "verifiedBy": "관할 경찰서 범죄경력회보서 발급시스템",
+        "method": "성범죄·아동학대 관련 범죄 전력 조회 회보서 검증",
+        "summary": "결격 사유 '해당 없음'이 확인되었습니다."
+      },
+      {
+        "type": "insurance",
+        "verified": true,
+        "label": "배상책임보험 가입",
+        "shortLabel": "배상책임보험",
+        "verifiedAt": "2026.10.30",
+        "verifiedBy": "KB손해보험 × 맡김 플랫폼 단체 가입",
+        "method": "대인·대물 배상책임보험 최대 1억 원 한도 가입 완료",
+        "summary": "돌봄 중 모든 안전사고에 대해 최대 1억 원까지 보장됩니다."
+      }
+    ],
+    "careers": [
+      { "period": "2022.06 ~ 현재", "organization": "맡김 전담 돌봄 선생님", "role": "대전 대덕구·동구 영유아 안심 돌봄" },
+      { "period": "2017.03 ~ 2022.05", "organization": "송촌동 햇살 어린이집", "role": "만 1~3세 담임 교사" },
+      { "period": "2013.02 ~ 2017.01", "organization": "대전 연세 소아청소년과", "role": "간호조무사" }
+    ],
+    "reviews": [
+      {
+        "id": "r7-1",
+        "parentName": "김지훈 아버지",
+        "childAge": "3세 여아",
+        "date": "2026.12.10",
+        "rating": 4.9,
+        "punctuality": 5,
+        "communication": 5,
+        "childReaction": 5,
+        "content": "아이가 미열이 있어 출근을 못 할 뻔했는데 체온을 1시간마다 기록해 보내주셔서 정말 안심이었습니다."
+      },
+      {
+        "id": "r7-2",
+        "parentName": "박소영 어머니",
+        "childAge": "2세 남아",
+        "date": "2026.11.26",
+        "rating": 4.7,
+        "punctuality": 5,
+        "communication": 5,
+        "childReaction": 4,
+        "content": "투약 의뢰서대로 정확히 챙겨주시고 아이 컨디션 변화를 세심하게 관찰해 주셨어요."
+      },
+      {
+        "id": "r7-3",
+        "parentName": "이민정 어머니",
+        "childAge": "5세 여아",
+        "date": "2026.11.11",
+        "rating": 4.6,
+        "punctuality": 5,
+        "communication": 4,
+        "childReaction": 5,
+        "content": "대덕구에서 이렇게 경력 탄탄한 선생님을 만나서 다행이에요."
+      },
+      {
+        "id": "r7-4",
+        "parentName": "최재원 아버지",
+        "childAge": "4세 남아",
+        "date": "2026.10.29",
+        "rating": 4.6,
+        "punctuality": 4,
+        "communication": 5,
+        "childReaction": 5,
+        "content": "견과류 알레르기 주의사항을 꼼꼼히 체크해 주셔서 감사했습니다."
+      }
+    ]
+  },
+  {
+    "id": "cg-8",
+    "name": "윤서현",
+    "age": 33,
+    "district": "중구",
+    "neighborhood": "태평동 · 유천동",
+    "avatarBg": "#F0ECE0",
+    "avatarAccent": "#7A6330",
+    "avatarEmoji": "🎵",
+    "experienceYears": 4,
+    "rating": 4.2,
+    "reviewCount": 3,
+    "hourlyRate": 14000,
+    "tagline": "음악·리듬 놀이와 차분한 저녁 식사 돌봄",
+    "bio": "유아음악 강사 경력을 살려 노래와 리듬 악기 놀이로 아이와 자연스럽게 친해지는 윤서현입니다. 부모님 퇴근 전까지 저녁 식사와 양치, 잠자리 준비까지 편안하게 도와드립니다.",
+    "specialties": ["음악·리듬 놀이", "저녁 식사·양치", "잠자리 준비", "하원 픽업"],
+    "availableDays": ["월", "화", "목", "금", "토"],
+    "availableTime": "15:00 ~ 21:30",
+    "ageGroups": ["유아 (3~5세)", "초등 저학년 (6~9세)"],
+    "aiMatchReason": "중구 태평·유천 · 저녁 시간대(21:30까지) 가능 · 4종 인증 완료",
+    "badges": [
+      {
+        "type": "identity",
+        "verified": true,
+        "label": "신원 인증 완료",
+        "shortLabel": "신원 인증",
+        "verifiedAt": "2026.11.01",
+        "verifiedBy": "맡김 신뢰검증팀 (PASS·주민등록증 대조)",
+        "method": "정부24 신분증 진위 확인 및 본인 계좌 검증",
+        "summary": "실명 및 대전 중구 거주지 검증이 완료되었습니다."
+      },
+      {
+        "type": "certificate",
+        "verified": true,
+        "label": "보육교사 2급 · 유아음악",
+        "shortLabel": "보육교사 2급",
+        "verifiedAt": "2026.11.02",
+        "verifiedBy": "한국보육진흥원 자격 조회 연동",
+        "method": "보육교사 2급 자격증 및 유아음악지도사 자격 원본 대조",
+        "summary": "정식 보육교사 자격 및 음악 교육 자격이 검증되었습니다."
+      },
+      {
+        "type": "criminal",
+        "verified": true,
+        "label": "범죄경력 조회 완료",
+        "shortLabel": "범죄경력 조회",
+        "verifiedAt": "2026.11.03",
+        "verifiedBy": "관할 경찰서 범죄경력회보서 발급시스템",
+        "method": "성범죄·아동학대 관련 범죄 전력 조회 회보서 검증",
+        "summary": "결격 사유 '해당 없음'이 확인되었습니다."
+      },
+      {
+        "type": "insurance",
+        "verified": true,
+        "label": "배상책임보험 가입",
+        "shortLabel": "배상책임보험",
+        "verifiedAt": "2026.11.04",
+        "verifiedBy": "KB손해보험 × 맡김 플랫폼 단체 가입",
+        "method": "대인·대물 배상책임보험 최대 1억 원 한도 가입 완료",
+        "summary": "돌봄 중 안전사고 및 파손에 대해 최대 1억 원까지 보장됩니다."
+      }
+    ],
+    "careers": [
+      { "period": "2024.01 ~ 현재", "organization": "맡김 돌봄 선생님", "role": "대전 중구 저녁 시간대 전담 돌봄" },
+      { "period": "2022.03 ~ 2023.12", "organization": "대전 유아음악교육원", "role": "방문 리듬·동요 강사" }
+    ],
+    "reviews": [
+      {
+        "id": "r8-1",
+        "parentName": "강수민 어머니",
+        "childAge": "4세 여아",
+        "date": "2026.12.02",
+        "rating": 4.4,
+        "punctuality": 4,
+        "communication": 4,
+        "childReaction": 5,
+        "content": "아이가 동요 부르면서 즐겁게 놀았대요. 늦은 저녁 시간까지 가능해서 맞벌이 부부에게 큰 도움이 됐습니다."
+      },
+      {
+        "id": "r8-2",
+        "parentName": "정우진 아버지",
+        "childAge": "6세 남아",
+        "date": "2026.11.17",
+        "rating": 4.2,
+        "punctuality": 4,
+        "communication": 4,
+        "childReaction": 4,
+        "content": "식사 챙겨주시고 양치까지 깔끔하게 마무리해 주셨어요."
+      },
+      {
+        "id": "r8-3",
+        "parentName": "김혜진 어머니",
+        "childAge": "5세 여아",
+        "date": "2026.11.03",
+        "rating": 4.0,
+        "punctuality": 4,
+        "communication": 4,
+        "childReaction": 4,
+        "content": "차분하게 돌봐주셔서 무난하고 좋았습니다."
+      }
+    ]
+  }
+]
